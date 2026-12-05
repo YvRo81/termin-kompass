@@ -96,6 +96,14 @@
     note: "BUS. Abfahrt: 15:00 Uhr.",
   },
   {
+    title: "Besuch Itertal Seniorenzentrum",
+    date: "2027-01-22",
+    time: "16:00 Uhr",
+    place: "Rathausplatz 3-13, 52152 Simmerath",
+    kind: "Auftritt",
+    note: "Privatanreise. Treffen: 15:30 Uhr.",
+  },
+  {
     title: "Freundschafts- und Tollitätentreffen KV de Vennkatze",
     date: "2027-01-22",
     time: "20:00 Uhr",
