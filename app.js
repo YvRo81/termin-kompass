@@ -52,7 +52,7 @@
     date: "2027-01-09",
     time: "Im Anschluss an Lichtenbusch",
     place: "DGH Kesternich, Vereinsweg 10, 52152 Simmerath",
-    kind: "Auftritt",
+    kind: "Intern",
     note: "BUS. Achtung: Abfrage bezüglich Eintrittskarten beachten.",
   },
   {
@@ -140,7 +140,7 @@
     date: "2027-01-29",
     time: "Uhrzeit folgt",
     place: "Festzelt Roetgen",
-    kind: "Intern",
+    kind: "Auftritt",
     note: "Privatanreise. Details folgen.",
   },
   {
@@ -403,7 +403,6 @@ function renderEvents() {
             }</span>`
           : "";
       const details = [performanceFromTime ? "" : event.time, event.place].filter(Boolean).join(" · ");
-      const showKindTag = !(event.kind === "Auftritt" && performanceLabel);
 
       if (performanceMatch) {
         noteText = noteText.replace(performanceMatch[0], "").trim();
@@ -427,7 +426,7 @@ function renderEvents() {
           </div>
           <div class="card-actions">
             ${isBusEvent(event) ? '<span class="bus-badge">BUS!</span>' : ""}
-            ${showKindTag ? `<span class="tag">${event.kind}</span>` : ""}
+            <span class="tag">${event.kind}</span>
             ${isOwnTravelEvent(event) ? '<span class="travel-tag">Privatanreise</span>' : ""}
             ${
               shouldShowRoute(event)
