@@ -426,7 +426,7 @@ function renderEvents() {
           </div>
           <div class="card-actions">
             ${isBusEvent(event) ? '<span class="bus-badge">BUS!</span>' : ""}
-            <span class="tag">${event.kind}</span>
+            ${event.kind !== "Intern" ? `<span class="tag">${event.kind}</span>` : ""}
             ${isOwnTravelEvent(event) ? '<span class="travel-tag">Privatanreise</span>' : ""}
             ${
               shouldShowRoute(event)
